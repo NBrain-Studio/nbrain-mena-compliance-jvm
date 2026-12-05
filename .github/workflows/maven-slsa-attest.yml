@@ -1,0 +1,28 @@
+name: Maven Package & Sigstore SLSA v1.0 Provenance
+
+on:
+  push:
+    branches: ["main"]
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+  attestations: write
+
+jobs:
+  build-and-attest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: "temurin"
+          java-version: "17"
+      - name: Build Maven JAR
+        run: mvn -B clean package
+      - name: Attest JVM JAR with Keyless Sigstore SLSA v1.0 Provenance
+        uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: "target/*.jar"

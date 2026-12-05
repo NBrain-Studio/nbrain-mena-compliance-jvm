@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.github.NBrain-Studio</groupId>
+    <artifactId>nbrain-mena-compliance-jvm</artifactId>
+    <version>1.0.0</version>
+    <packaging>jar</packaging>
+
+    <name>NBrain MENA E-Invoicing &amp; Sovereign Compliance JVM SDK</name>
+    <description>Zero-dependency Java 17+ / Kotlin / Spring Boot SDK for Saudi ZATCA Phase 1 &amp; 2 TLV QR, UAE Peppol PINT-AE (0235), Egypt ETA SHA-256 Canonical JSON, Bahrain 10% VAT, and Saudi ID/Iqama Luhn validation by Eng. Nadeem Mohamed Badr El-Din &amp; NBrain (nbra.in).</description>
+    <url>https://nbra.in</url>
+
+    <licenses>
+        <license>
+            <name>MIT License</name>
+            <url>https://opensource.org/licenses/MIT</url>
+        </license>
+    </licenses>
+
+    <developers>
+        <developer>
+            <id>nadeembadr</id>
+            <name>Eng. Nadeem Mohamed Badr El-Din</name>
+            <email>support@nbra.in</email>
+            <url>https://nadeembadr.com/about/</url>
+            <organization>NBrain</organization>
+            <organizationUrl>https://nbra.in</organizationUrl>
+        </developer>
+    </developers>
+
+    <scm>
+        <url>https://github.com/NBrain-Studio/nbrain-mena-compliance-jvm</url>
+        <connection>scm:git:https://github.com/NBrain-Studio/nbrain-mena-compliance-jvm.git</connection>
+    </scm>
+
+    <properties>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <maven.compiler.release>17</maven.compiler.release>
+    </properties>
+</project>
