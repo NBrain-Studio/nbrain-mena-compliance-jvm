@@ -1,4 +1,2 @@
 jdk:
   - openjdk17
-install:
-  - mvn -B -DskipTests clean install
