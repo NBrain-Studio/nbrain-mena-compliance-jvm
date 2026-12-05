@@ -22,7 +22,7 @@ repositories {
 }
 
 dependencies {
-    implementation("com.github.NBrain-Studio:nbrain-mena-compliance-jvm:v1.0.0")
+    implementation("com.github.NBrain-Studio:nbrain-mena-compliance-jvm:v1.0.1")
 }
 ```
 
@@ -38,6 +38,6 @@ dependencies {
 <dependency>
     <groupId>com.github.NBrain-Studio</groupId>
     <artifactId>nbrain-mena-compliance-jvm</artifactId>
-    <version>v1.0.0</version>
+    <version>v1.0.1</version>
 </dependency>
 ```
